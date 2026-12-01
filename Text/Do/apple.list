@@ -1,43 +1,43 @@
 #  身份认证与安全登录
-DOMAIN,account.apple.com,PROXY
-DOMAIN,appleid.apple.com,PROXY
-DOMAIN,idmsa.apple.com,PROXY
-DOMAIN,gsa.apple.com,PROXY
-DOMAIN-SUFFIX,appleid.cdn-apple.com,PROXY
-DOMAIN-SUFFIX,clientflow.apple.com,PROXY
+DOMAIN,account.apple.com
+DOMAIN,appleid.apple.com
+DOMAIN,idmsa.apple.com
+DOMAIN,gsa.apple.com
+DOMAIN-SUFFIX,appleid.cdn-apple.com
+DOMAIN-SUFFIX,clientflow.apple.com
 
 # App Store
-DOMAIN-SUFFIX,apps.apple.com,PROXY
-DOMAIN-SUFFIX,itunes.apple.com,PROXY
-DOMAIN-SUFFIX,buy.itunes.apple.com,PROXY
-DOMAIN,init.itunes.apple.com,PROXY
-DOMAIN,bag.itunes.apple.com,PROXY
-DOMAIN,xp.apple.com,PROXY
-DOMAIN-SUFFIX,mzstatic.com,PROXY
+DOMAIN-SUFFIX,apps.apple.com
+DOMAIN-SUFFIX,itunes.apple.com
+DOMAIN-SUFFIX,buy.itunes.apple.com
+DOMAIN,init.itunes.apple.com
+DOMAIN,bag.itunes.apple.com
+DOMAIN,xp.apple.com
+DOMAIN-SUFFIX,mzstatic.com
 
 # 媒体服务
-DOMAIN-SUFFIX,apple.news,PROXY
-DOMAIN-SUFFIX,news-edge.apple.com,PROXY
-DOMAIN-SUFFIX,news-events.apple.com,PROXY
-DOMAIN-SUFFIX,tv.apple.com,PROXY
-DOMAIN-SUFFIX,play.itunes.apple.com,PROXY
-DOMAIN-SUFFIX,music.apple.com,PROXY
-DOMAIN-SUFFIX,podcasts.apple.com,PROXY
-DOMAIN-SUFFIX,books.apple.com,PROXY
-DOMAIN-SUFFIX,amp-api.podcasts.apple.com,PROXY
-DOMAIN-SUFFIX,amp-api-edge.apps.apple.com,PROXY
+DOMAIN-SUFFIX,apple.news
+DOMAIN-SUFFIX,news-edge.apple.com
+DOMAIN-SUFFIX,news-events.apple.com
+DOMAIN-SUFFIX,tv.apple.com
+DOMAIN-SUFFIX,play.itunes.apple.com
+DOMAIN-SUFFIX,music.apple.com
+DOMAIN-SUFFIX,podcasts.apple.com
+DOMAIN-SUFFIX,books.apple.com
+DOMAIN-SUFFIX,amp-api.podcasts.apple.com
+DOMAIN-SUFFIX,amp-api-edge.apps.apple.com
 
 # Siri、听写与 Spotlight 搜索建议
-DOMAIN-SUFFIX,siri.apple.com,PROXY
-DOMAIN-SUFFIX,guzzoni.apple.com,PROXY
-DOMAIN-SUFFIX,smoot.apple.com,PROXY
+DOMAIN-SUFFIX,siri.apple.com
+DOMAIN-SUFFIX,guzzoni.apple.com
+DOMAIN-SUFFIX,smoot.apple.com
 
 # 新增探测与原生中继主机
-DOMAIN,apple-native-relay.apple.com,PROXY
-DOMAIN-SUFFIX,mask.icloud.com,PROXY
-DOMAIN-SUFFIX,mask-api.icloud.com,PROXY
-DOMAIN-SUFFIX,mask.apple-dns.net,PROXY
+DOMAIN,apple-native-relay.apple.com
+DOMAIN-SUFFIX,mask.icloud.com
+DOMAIN-SUFFIX,mask-api.icloud.com
+DOMAIN-SUFFIX,mask.apple-dns.net
 
 # 身份验证器
-DOMAIN-SUFFIX,smp-device-content.apple.com,PROXY
-DOMAIN-SUFFIX,idv.cdn-apple.com,PROXY
+DOMAIN-SUFFIX,smp-device-content.apple.com
+DOMAIN-SUFFIX,idv.cdn-apple.com
