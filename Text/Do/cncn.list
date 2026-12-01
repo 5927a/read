@@ -1,18 +1,50 @@
-# 静态资源与 App 下载大文件
-DOMAIN-SUFFIX,mzstatic.com
-DOMAIN-SUFFIX,iosapps.itunes.apple.com
-DOMAIN-SUFFIX,osxapps.itunes.apple.com
-DOMAIN-SUFFIX,aaplimg.com
+# 设备激活
+DOMAIN,albert.apple.com
+DOMAIN,captive.apple.com
+DOMAIN,gs.apple.com
+DOMAIN,humb.apple.com
+DOMAIN,static.ips.apple.com
+DOMAIN,sq-device.apple.com
+DOMAIN,tbsc.apple.com
+DOMAIN,time-ios.apple.com
+DOMAIN,time.apple.com
+
+# iCloud
+DOMAIN-SUFFIX,icloud.com
+DOMAIN-SUFFIX,icloud-content.com
+DOMAIN-SUFFIX,apple-cloudkit.com
+DOMAIN-SUFFIX,gc.apple.com
 DOMAIN-SUFFIX,cdn-apple.com
-DOMAIN-SUFFIX,apple.com.cn
+DOMAIN-SUFFIX,apple-dns.net
+DOMAIN-SUFFIX,me.com
+DOMAIN-SUFFIX,mac.com
+DOMAIN,gateway.icloud.com
+DOMAIN,setup.icloud.com
+DOMAIN,probe.icloud.com
+DOMAIN,pong.icloud.com
+DOMAIN,metrics.icloud.com
 
-# iOS / macOS 系统级固件更新 (OTA)
-DOMAIN-SUFFIX,appldnld.apple.com
-DOMAIN-SUFFIX,swcdn.apple.com
+# iOS 系统更新、固件下载与基带配置
 DOMAIN-SUFFIX,mesu.apple.com
-DOMAIN-SUFFIX,gs.apple.com
+DOMAIN-SUFFIX,gdmf.apple.com
+DOMAIN-SUFFIX,gdmf-ados.apple.com
+DOMAIN-SUFFIX,appldnld.apple.com
+DOMAIN-SUFFIX,gg.apple.com
+DOMAIN-SUFFIX,configuration.apple.com
 
-# 苹果推送通知服务 (APNs)
+# 证书验证与 OCSP/CRL
+DOMAIN-SUFFIX,certs.apple.com
+DOMAIN-SUFFIX,crl.apple.com
+DOMAIN-SUFFIX,valid.apple.com
+DOMAIN,ocsp.apple.com
+DOMAIN,ocsp2.apple.com
+DOMAIN,ocsp.digicert.com
+DOMAIN,ocsp.digicert.cn
+
+# 应用验证
+DOMAIN-SUFFIX,appattest.apple.com
+
+# APNs 消息推送服务
 DOMAIN-SUFFIX,push.apple.com
 
 # 系统底层维系与 Wi-Fi 验证
