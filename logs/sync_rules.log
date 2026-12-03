@@ -1,0 +1,29 @@
+2026-12-03 16:59:31 [INFO] ==================== 规则同步与审查任务开始 ====================
+2026-12-03 16:59:31 [INFO] [1/4] 下载、审查并按格式分流...
+2026-12-03 16:59:32 [INFO]   -> [SURGE 落位 /opt/github/read/Text/Do/nocn.list] | SURGE (匹配得分=858/429)
+2026-12-03 16:59:33 [INFO]   -> [DNSMASQ 落位 /opt/github/read/curl/accelerated-domains.china.conf] | DNSMASQ (匹配得分=219012/109506)
+2026-12-03 16:59:34 [INFO]   -> [dnsmasq 分流] accelerated-domains.china.conf -> scn.list (109500 条, 跳过 6 行)
+2026-12-03 16:59:34 [INFO]   -> [二进制库隔离] /opt/github/read/curl/geosite.dat | 二进制库校验通过 (4370347 bytes)
+2026-12-03 16:59:34 [INFO]   -> [二进制库隔离] /opt/github/read/curl/Country.mmdb | 二进制库校验通过 (7642495 bytes)
+2026-12-03 16:59:35 [INFO]   -> [SURGE 落位 /opt/github/read/curl/HTTPDNS.Block.list] | SURGE (匹配得分=128/64)
+2026-12-03 16:59:36 [INFO]   -> [ADGUARD 落位 /opt/github/read/curl/filter.txt] | ADGUARD (匹配得分=400782/200672)
+2026-12-03 16:59:36 [INFO]   -> [ADGUARD 落位 /opt/github/read/curl/AWAvenue-Ads-Rule.txt] | ADGUARD (匹配得分=1976/992)
+2026-12-03 16:59:36 [INFO]   -> [OTHER 落位 /opt/github/read/curl/nocn.list] | OTHER (匹配得分=4484/4484)
+2026-12-03 16:59:39 [INFO]   -> [OTHER 落位 /opt/github/read/curl/cn.list] | OTHER (匹配得分=110210/110260)
+2026-12-03 16:59:41 [INFO]   -> [OTHER 落位 /opt/github/read/curl/cncn.list] | OTHER (匹配得分=110427/110427)
+2026-12-03 16:59:41 [INFO]   -> [OTHER 落位 /opt/github/read/curl/aple.list] | OTHER (匹配得分=1559/1559)
+2026-12-03 16:59:42 [INFO]   -> [OTHER 落位 /opt/github/read/curl/proxy.list] | OTHER (匹配得分=6859/6859)
+2026-12-03 16:59:43 [INFO]   -> [QX 就位 Ho] /opt/github/read/Text/Ho/ad.list | QUANX (匹配得分=201124/100562)
+2026-12-03 16:59:45 [INFO]   -> [OTHER 落位 /opt/github/read/Text/Do/ad.list] | OTHER (匹配得分=100562/100562)
+2026-12-03 16:59:45 [INFO] [2/4] 执行配置的广告域名清洗与合并...
+2026-12-03 16:59:46 [INFO]   -> [广告合并完成] ada.list & ada.list (199136 域名)
+2026-12-03 16:59:46 [INFO] [3/4] 导出 AdGuard 规则...
+2026-12-03 16:59:46 [INFO]   -> [AdG 完成] /opt/github/read/Text/Adg/cn.list (110427 条)
+2026-12-03 16:59:46 [INFO]   -> [AdG 完成] /opt/github/read/Text/Adg/aple.list (1559 条)
+2026-12-03 16:59:46 [INFO]   -> [AdG 完成] /opt/github/read/Text/Adg/pro.list (6859 条)
+2026-12-03 16:59:46 [INFO] [4/4] 审查并将 Text/Do 转换为同名 Quantumult X 规则写入 Text/Ho...
+2026-12-03 16:59:46 [INFO]   -> [跳过已由专用/原生流程产出] ad.list
+2026-12-03 16:59:46 [INFO]   -> [跳过已由专用/原生流程产出] ada.list
+2026-12-03 16:59:46 [INFO]   -> [Do->Ho 完成] /opt/github/read/Text/Do/nocn.list (SURGE) -> /opt/github/read/Text/Ho/nocn.list | 输出 426 条 | 跳过 0 行 | 样例=[]
+2026-12-03 16:59:48 [INFO]   -> [Do->Ho 完成] /opt/github/read/Text/Do/scn.list (OTHER) -> /opt/github/read/Text/Ho/scn.list | 输出 109500 条 | 跳过 0 行 | 样例=[]
+2026-12-03 16:59:48 [INFO] ==================== 规则同步与审查任务完成 ====================
