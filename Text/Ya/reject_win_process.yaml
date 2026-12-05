@@ -250,3 +250,10 @@ payload:
   - PROCESS-NAME,DTDrop64.exe
   - PROCESS-NAME,KillPot64.exe
   - PROCESS-NAME,dokanctl.exe
+
+  # ======================
+  # app访问
+  # ======================
+  - AND,((PROCESS-NAME,DingTalk.exe),(DOMAIN-SUFFIX,google.com)),REJECT
+  - AND,((PROCESS-NAME,WXWorkWeb.exe),(DOMAIN-SUFFIX,google.com)),REJECT
+  - AND,((PROCESS-NAME,WXWork.exe),(DOMAIN-SUFFIX,google.com)),REJECT
