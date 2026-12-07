@@ -244,8 +244,8 @@ DOMAIN-SUFFIX,l.qq.com
 DOMAIN-SUFFIX,adukwai.com
 
 #═════════════════════#
-DOMAIN-SUFFIX,,trace.qq.com
-DOMAIN-SUFFIX,,trace.video.qq.com
+DOMAIN-SUFFIX,trace.qq.com
+DOMAIN-SUFFIX,trace.video.qq.com
 
 #高德
 AND,((URL-REGEX,"^http:\/\/.+\/amdc\/mobileDispatch"),(USER-AGENT,"AMapiPhone*"))
