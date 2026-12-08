@@ -496,3 +496,6 @@ DOMAIN-SUFFIX,dongchedi.com
 # 步步高
 DOMAIN-SUFFIX,eebbk.net
 DOMAIN-SUFFIX,eebbk.com
+
+# 微软
+DOMAIN-SUFFIX,msftconnecttest.com
