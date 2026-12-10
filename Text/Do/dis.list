@@ -34,7 +34,6 @@ DOMAIN-SUFFIX,tb.sogou.com
 DOMAIN-SUFFIX,vinci.ie.sogou.com
 DOMAIN-SUFFIX,wap.sogou.com
 DOMAIN-SUFFIX,sogou.com
-
 DOMAIN-SUFFIX,dr-ime.baidu.com
 DOMAIN-SUFFIX,mime.baidu.com
 DOMAIN-SUFFIX,olime.baidu.com
@@ -134,8 +133,6 @@ DOMAIN,t.fanglinad.com
 DOMAIN,nfy.slyxmobi.com
 DOMAIN,api.mobrtb.com
 DOMAIN,ssp.maplehaze.cn
-
-#═════════════════════#
 DOMAIN,cdn.cmgadx.com
 DOMAIN,adsoss.zhinengxiyifang.cn
 DOMAIN,bdsp-x.jd.com
@@ -148,13 +145,6 @@ DOMAIN,httpdns.yunxindns.com
 DOMAIN,httpdns.calorietech.com
 DOMAIN,lofter.httpdns.c.163.com
 DOMAIN,music.httpdns.c.163.com
-
-# 【B站】｜来源:原 ----------
-# 注意：anti-AD故意没拦这4条，单独使用可能影响B站，异常就注释
-#DOMAIN,api.biliapi.com
-#DOMAIN,app.biliapi.com
-#DOMAIN,api.biliapi.net
-#DOMAIN,app.biliapi.net
 
 # 【抖音】长连接
 # 抖音消息/直播异常时，注释掉本段
