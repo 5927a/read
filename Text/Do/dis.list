@@ -1,51 +1,30 @@
 # 高德地图
-DOMAIN,amap-aos-info-nogw.amap.com
 DOMAIN,free-aos-cdn-image.amap.com
 DOMAIN-SUFFIX,v.smtcdns.com
 
 # 钉钉、优酷、小红书、阿里追踪、京东快手
 DOMAIN,adashx.ut.dingtalk.com
 DOMAIN,h-adashx.ut.dingtalk.com
-DOMAIN,pcapp-data-collect.youku.com
-DOMAIN,h-adashx.ut.taobao.com
-DOMAIN,apm-fe.xiaohongshu.com
 DOMAIN,userlink.alicdn.com
 DOMAIN,idklog.ingeek.com
-DOMAIN,open.e.kuaishou.com
-DOMAIN,log.mmstat.com
-DOMAIN-SUFFIX,mmstat.com
 
 # 运营商
 DOMAIN-SUFFIX,cmpassport.com
 DOMAIN-SUFFIX,wostore.cn
-DOMAIN-SUFFIX,id6.me
-DOMAIN-SUFFIX,jspatch.com   
-DOMAIN-SUFFIX,online-metrix.net
+DOMAIN-SUFFIX,jspatch.com
 
 # 东方财富广告
-DOMAIN-SUFFIX,emdcadvertise.eastmoney.com
-DOMAIN-SUFFIX,js4.eastmoney.com
-DOMAIN-SUFFIX,same.eastmoney.com
 DOMAIN-SUFFIX,g1.dfcfw.com
-
-# 腾讯广告与广点通
-DOMAIN-SUFFIX,adsmind.gdtimg.com
-DOMAIN-SUFFIX,x.adnet.qq.com
-DOMAIN-SUFFIX,gdt.qq.com
 
 # 输入法相关
 DOMAIN-SUFFIX,account.sogou.com
 DOMAIN-SUFFIX,cloud.pinyin.sogou.com
 DOMAIN-SUFFIX,config.pinyin.sogou.com
-DOMAIN-SUFFIX,config.push.sogou.com
 DOMAIN-SUFFIX,data.ie.sogou.com
 DOMAIN-SUFFIX,get.sogou.com
 DOMAIN-SUFFIX,ie.sogou.com
 DOMAIN-SUFFIX,ime.sogou.com
-DOMAIN-SUFFIX,info.pinyin.sogou.com
 DOMAIN-SUFFIX,macime.sogou.com
-DOMAIN-SUFFIX,p3p.sogou.com
-DOMAIN-SUFFIX,ping.pinyin.sogou.com
 DOMAIN-SUFFIX,pinyin.sogou.com
 DOMAIN-SUFFIX,proxy.sogou.com
 DOMAIN-SUFFIX,push.sogou.com
@@ -63,7 +42,6 @@ DOMAIN-SUFFIX,pcinput.baidu.com
 DOMAIN-SUFFIX,tips.ime.baidu.com
 DOMAIN-SUFFIX,typing.bae.baidu.com
 DOMAIN-SUFFIX,updateime.baidu.com
-DOMAIN-SUFFIX,hm.baidu.com
 
 # 掌阅 / iReader 阅读类
 DOMAIN-SUFFIX,ireader.com
@@ -98,19 +76,11 @@ DOMAIN-SUFFIX,corp3g.cn
 DOMAIN-SUFFIX,safebrowsing.googleapis.com
 DOMAIN-SUFFIX,safebrowsing.googleapis-cn.com
 DOMAIN-SUFFIX,urlsec.qq.com
-DOMAIN-SUFFIX,rmonitor.qq.com
 DOMAIN-SUFFIX,r.release.qq.com
-DOMAIN-SUFFIX,beacon.qq.com
-DOMAIN-SUFFIX,otheve.beacon.qq.com
-DOMAIN-SUFFIX,oth.eve.mdt.qq.com
-DOMAIN-SUFFIX,oth.str.mdt.qq.com
-DOMAIN-SUFFIX,h.trace.qq.com
 
 # 万年历
 DOMAIN,msgn.51wnl-cq.com
-DOMAIN,ad.bayescom.com
 DOMAIN,adn.51wnl-cq.com
-DOMAIN,ad.51wnl-cq.com
 DOMAIN,abconfig.51wnl-cq.com
 DOMAIN,apic.51wnl-cq.com
 DOMAIN,r.51wnl-cq.com
@@ -119,39 +89,29 @@ DOMAIN,mantis.bayescom.com
 DOMAIN,dspad.51wnl-cq.com
 DOMAIN,long.fei.somamobi.com
 DOMAIN,stats.litemob.net
-DOMAIN-SUFFIX,getui.net
 DOMAIN-SUFFIX,partner.sm.cn
-DOMAIN-SUFFIX,1rtb.com
 DOMAIN-SUFFIX,oartner.uc.cn
 DOMAIN-SUFFIX,partner.uc.cn
 DOMAIN-SUFFIX,iytcdn.com
 
 # 高德地图开屏
-DOMAIN,amap-aos-info-nogw.amap.com
-DOMAIN,amdc.m.taobao.com
 DOMAIN,awaken.amap.com
-DOMAIN,free-aos-cdn-image.amap.com
 
 # 其他杂项
-DOMAIN-SUFFIX,wostore.cn
 DOMAIN-SUFFIX,collect.ux.21cn.com
 DOMAIN-SUFFIX,fengkongcloud.com
 DOMAIN-SUFFIX,tnc3-alisc1.zijieapi.com
 DOMAIN-SUFFIX,jddebug.com
-DOMAIN-SUFFIX,bootpreload.uve.weibo.com
 DOMAIN-SUFFIX,google.cn
 DOMAIN-SUFFIX,fanyi.baidu.com
 DOMAIN-SUFFIX,fanyi-api.baidu.com
 DOMAIN-SUFFIX,fanyi.youdao.com
 DOMAIN-SUFFIX,xterminal.cn
-DOMAIN-SUFFIX,doubleclick-cn.net
 DOMAIN-SUFFIX,bitenn.com
 DOMAIN-SUFFIX,pv.sohu.com
-DOMAIN-SUFFIX,gw.365you.com
 
 # 【字节】字节跳动 / 穿山甲
 DOMAIN,lf-ad-ies.bytecdn.cn
-DOMAIN,log.snssdk.com
 DOMAIN,s3a.pstatp.com
 DOMAIN,tosv.boe.byted.org
 DOMAIN,tosv.byted.org
@@ -159,7 +119,6 @@ DOMAIN,da.bridgeturbo.com
 DOMAIN,adx-os.bridgeturbo.com
 
 # 【腾讯】统计 / 腾讯视频配置
-DOMAIN,rmonitor.qq.com
 DOMAIN,info4.video.qq.com
 DOMAIN,info6.video.qq.com
 
@@ -167,9 +126,8 @@ DOMAIN,info6.video.qq.com
 DOMAIN,fc-video.cdn.bcebos.com
 DOMAIN,fcvbjbcebos.baidu.com
 
-# 【联盟】广告联盟 
+# 【联盟】广告联盟
 DOMAIN,sdk.tianmu.mobi
-DOMAIN,tracker.tianmu.mobi
 DOMAIN,adx.adtaipo.com
 DOMAIN,adxapi.readgps.com
 DOMAIN,t.fanglinad.com
@@ -178,14 +136,12 @@ DOMAIN,api.mobrtb.com
 DOMAIN,ssp.maplehaze.cn
 
 #═════════════════════#
-DOMAIN,sdk1xyajs.data.kuiniuca.com
 DOMAIN,cdn.cmgadx.com
 DOMAIN,adsoss.zhinengxiyifang.cn
 DOMAIN,bdsp-x.jd.com
 
 # 【海外】海外广告网络
 DOMAIN,gfp.veta.naver.com
-DOMAIN,imgx.jampp.com
 
 # 【DNS】HTTPDNS
 DOMAIN,httpdns.yunxindns.com
@@ -212,7 +168,6 @@ DOMAIN,t-ads.xiaohongshu.com
 # 【知乎】
 DOMAIN,appcloud.zhihu.com
 DOMAIN,mqtt.zhihu.com
-DOMAIN,sugar.zhihu.com
 
 #═════════════════════#
 DOMAIN,apm.gotokeep.com
@@ -229,7 +184,6 @@ DOMAIN,ad.mcloud.139.com
 DOMAIN,ad.xiaotucc.com
 DOMAIN,ad.ysepay.com
 DOMAIN,ads.ysepay.com
-DOMAIN,ad.line-scdn.net
 DOMAIN,axxd.xmseeyouyima.com
 DOMAIN,ssp.soulapp.cn
 DOMAIN,live-ads.huya.com
@@ -244,7 +198,6 @@ DOMAIN-SUFFIX,l.qq.com
 DOMAIN-SUFFIX,adukwai.com
 
 #═════════════════════#
-DOMAIN-SUFFIX,trace.qq.com
 DOMAIN-SUFFIX,trace.video.qq.com
 
 #高德
