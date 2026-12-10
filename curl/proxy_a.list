@@ -101,6 +101,9 @@ DOMAIN,standchartbank.tt.omtrdc.net
 DOMAIN,store.ui.com.cn
 DOMAIN,straitsx-826709081262441084-b790f87a2ae6fd417434295.freshchat.com
 DOMAIN,tesla-cdn.thron.com
+DOMAIN,time.chu.nrc.ca
+DOMAIN,time.smg.gov.mo
+DOMAIN,time.ufe.cz
 DOMAIN,translomatic.foxfortmobile.com
 DOMAIN,ubisoft.siteintercept.qualtrics.com
 DOMAIN,ut1-time.colorado.edu
@@ -21665,6 +21668,8 @@ DOMAIN-SUFFIX,qwant.com
 DOMAIN-SUFFIX,qwant.de
 DOMAIN-SUFFIX,qwant.fr
 DOMAIN-SUFFIX,qwant.it
+DOMAIN-SUFFIX,qwen.ai
+DOMAIN-SUFFIX,qwenlm.ai
 DOMAIN-SUFFIX,qx.net
 DOMAIN-SUFFIX,qxbbs.org
 DOMAIN-SUFFIX,qysg.cc
