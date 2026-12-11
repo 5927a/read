@@ -571,3 +571,42 @@
 2026-12-11 07:00:25 [INFO]   -> [Do->Ho 完成] /opt/github/read/Text/Do/sad.list (OTHER) -> /opt/github/read/Text/Ho/sad.list | 输出 224888 条 | 跳过 0 行 | 样例=[]
 2026-12-11 07:00:27 [INFO]   -> [Do->Ho 完成] /opt/github/read/Text/Do/scn.list (OTHER) -> /opt/github/read/Text/Ho/scn.list | 输出 107953 条 | 跳过 0 行 | 样例=[]
 2026-12-11 07:00:27 [INFO] ========== 同步与审查完成 ==========
+2026-12-12 07:00:02 [INFO] ========== 开始同步与审查 ==========
+2026-12-12 07:00:02 [INFO] [1/5] 下载、审查并按格式分流...
+2026-12-12 07:00:02 [INFO]   -> [SURGE 落位 /opt/github/read/Text/Do/nocn.list] | SURGE (得分=858/429)
+2026-12-12 07:00:03 [INFO]   -> [DNSMASQ 落位 /opt/github/read/curl/accelerated-domains.china.conf] | DNSMASQ (得分=215816/107908)
+2026-12-12 07:00:04 [INFO]   -> [dnsmasq 分流] accelerated-domains.china.conf -> scn.list (107902 条, 跳过 6 行)
+2026-12-12 07:00:04 [INFO]   -> [二进制库保留] /opt/github/read/curl/geosite.dat | 二进制库校验通过 (4373502 bytes)
+2026-12-12 07:00:04 [INFO]   -> [二进制库保留] /opt/github/read/curl/Country.mmdb | 二进制库校验通过 (7653832 bytes)
+2026-12-12 07:00:05 [INFO]   -> [SURGE 落位 /opt/github/read/curl/HTTPDNS.Block.list] | SURGE (得分=128/64)
+2026-12-12 07:00:06 [INFO]   -> [ADGUARD 落位 /opt/github/read/curl/filter.txt] | ADGUARD (得分=409328/204946)
+2026-12-12 07:00:06 [INFO]   -> [ADGUARD 落位 /opt/github/read/curl/AWAvenue-Ads-Rule.txt] | ADGUARD (得分=1976/992)
+2026-12-12 07:00:06 [INFO]   -> [OTHER 落位 /opt/github/read/curl/nocn.list] | OTHER (得分=4489/4489)
+2026-12-12 07:00:08 [INFO]   -> [OTHER 落位 /opt/github/read/curl/cn.list] | OTHER (得分=108632/108681)
+2026-12-12 07:00:11 [INFO]   -> [OTHER 落位 /opt/github/read/curl/cncn.list] | OTHER (得分=110427/110427)
+2026-12-12 07:00:11 [INFO]   -> [OTHER 落位 /opt/github/read/curl/aple.list] | OTHER (得分=1559/1559)
+2026-12-12 07:00:11 [INFO]   -> [OTHER 落位 /opt/github/read/curl/proxy.list] | OTHER (得分=6859/6859)
+2026-12-12 07:00:11 [INFO]   -> [备份] /opt/github/read/Text/Ho/ad.list -> /opt/github/read/bak/Ho/ad.list.bak
+2026-12-12 07:00:13 [INFO]   -> [QX 就位 Ho] /opt/github/read/Text/Ho/ad.list | QUANX (得分=207058/103529)
+2026-12-12 07:00:13 [INFO]   -> [备份] /opt/github/read/Text/Do/ad.list -> /opt/github/read/bak/Do/ad.list.bak
+2026-12-12 07:00:15 [INFO]   -> [OTHER 落位 /opt/github/read/Text/Do/ad.list] | OTHER (得分=103529/103529)
+2026-12-12 07:00:16 [INFO]   -> [SURGE 落位 /opt/github/read/curl/proxy_a.list] | SURGE (得分=60290/30145)
+2026-12-12 07:00:16 [INFO] [2/5] 清洗并合并广告域名...
+2026-12-12 07:00:16 [INFO]   -> [广告合并完成] ada.list & ada.list (203404 域名)
+2026-12-12 07:00:16 [INFO] [3/5] 导出 AdGuard 规则...
+2026-12-12 07:00:16 [INFO]   -> [AdG 完成] /opt/github/read/Text/Adg/cn.list (110427 条)
+2026-12-12 07:00:16 [INFO]   -> [AdG 完成] /opt/github/read/Text/Adg/aple.list (1559 条)
+2026-12-12 07:00:16 [INFO]   -> [AdG 完成] /opt/github/read/Text/Adg/pro.list (6859 条)
+2026-12-12 07:00:16 [INFO]   -> [AdG 完成] /opt/github/read/Text/Adg/proxy_a.list (29965 条)
+2026-12-12 07:00:16 [INFO] [4/5] 执行多文件去重合并任务...
+2026-12-12 07:00:17 [INFO]   -> [去重合并完成] /opt/github/read/Text/Adg/us.list | 可用源文件=2/2 | 输出=30193 条
+2026-12-12 07:00:17 [INFO] [5/5] 审查并将 Text/Do 转为同名 Quantumult X 规则写入 Text/Ho...
+2026-12-12 07:00:17 [INFO]   -> [跳过已处理] ad.list
+2026-12-12 07:00:17 [INFO]   -> [跳过已处理] ada.list
+2026-12-12 07:00:18 [WARNING]   -> [审查跳过 Do->Ho] /opt/github/read/Text/Do/adg.list | 类型=INVALID | 原因=无法识别有效规则格式 | 样例=['+.rugosaaidman.click', '+.qzozgfo9qk12z7e.cfd', '+.7ut9n4f4ugecpyk1.rest', '+.rsrgkzgjaoxwo.website', '+.ember-static.xyz']
+2026-12-12 07:00:18 [WARNING]   -> [审查跳过 Do->Ho] /opt/github/read/Text/Do/adg.mrs | 类型=INVALID | 原因=文本文件含空字节 (\x00) | 样例=[]
+2026-12-12 07:00:20 [WARNING]   -> [审查跳过 Do->Ho] /opt/github/read/Text/Do/cad.list | 类型=INVALID | 原因=无法识别有效规则格式 | 样例=['+.0.avmarket.rs', '+.0.myikas.com', '+.0.net.easyjet.com', '+.000491b06a.com', '+.000c34b44b.1c3139f0ca.com']
+2026-12-12 07:00:20 [INFO]   -> [Do->Ho 完成] /opt/github/read/Text/Do/nocn.list (SURGE) -> /opt/github/read/Text/Ho/nocn.list | 输出 426 条 | 跳过 0 行 | 样例=[]
+2026-12-12 07:00:25 [INFO]   -> [Do->Ho 完成] /opt/github/read/Text/Do/sad.list (OTHER) -> /opt/github/read/Text/Ho/sad.list | 输出 224888 条 | 跳过 0 行 | 样例=[]
+2026-12-12 07:00:27 [INFO]   -> [Do->Ho 完成] /opt/github/read/Text/Do/scn.list (OTHER) -> /opt/github/read/Text/Ho/scn.list | 输出 107902 条 | 跳过 0 行 | 样例=[]
+2026-12-12 07:00:27 [INFO] ========== 同步与审查完成 ==========
