@@ -1,4 +1,5 @@
-rules:
+# 禁止
++rules:
   - PROCESS-NAME,cn.wps.moffice_eng,REJECT
   - PROCESS-NAME,com.xiaomi.market,REJECT
   - PROCESS-NAME,com.iflytek.inputmethod.miui,REJECT
